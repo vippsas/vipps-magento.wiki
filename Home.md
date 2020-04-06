@@ -1,3 +1,4 @@
+# Vipps Payment Module for Magento 2
 
 ## About Vipps Payment for Magento 2
 
