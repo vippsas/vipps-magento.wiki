@@ -62,11 +62,11 @@ For information about how to find the above values, see the [Vipps Developer Por
 
 # Basic Vipps Settings
 
-![Screenshot of Basic Vipps Settings](docs/images/vipps_basic.png)
+![Screenshot of Basic Vipps Settings](https://github.com/vippsas/vipps-magento/blob/master/docs/images/vipps_basic.png)
 
 # Express Checkout Settings
 
-![Screenshot of Express Vipps Settings](docs/images/express_vipps_settings.png)
+![Screenshot of Express Vipps Settings](https://github.com/vippsas/vipps-magento/blob/master/docs/images/express_vipps_settings.png)
 
 # Quote Monitoring
 
