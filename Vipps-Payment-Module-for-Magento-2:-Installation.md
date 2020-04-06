@@ -1,5 +1,3 @@
-# Vipps Payment Module for Magento 2: Installation
-
 # Prerequisites
 
 1. [Magento 2.2](https://devdocs.magento.com/guides/v2.2/release-notes/bk-release-notes.html) or later
