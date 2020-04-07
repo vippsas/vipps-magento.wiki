@@ -1,4 +1,3 @@
-# DEBUG
 
 If you have experienced any issue with Vipps try to enable `Request Profiling` or `Debug` features under vipps payment configuration area: 
 
