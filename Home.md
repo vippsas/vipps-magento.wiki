@@ -36,7 +36,7 @@ By clicking the `Configure` button, all configuration module settings will be sh
 
 ## Documentation
 
-Please read a documentation in [Documentation](https://github.com/vippsas/vipps-magento/wiki/Documentation)
+Please find more information on the [Documentation](https://github.com/vippsas/vipps-magento/wiki/Documentation) page
 
 ## FAQ
 
