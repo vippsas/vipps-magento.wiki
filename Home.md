@@ -46,11 +46,6 @@ Please follow the info in [FAQ](https://github.com/vippsas/vipps-magento/wiki/FA
 
 If you discover any bugs, technical issues or you simply have a feature request, please create a [GitHub issue](https://github.com/vippsas/vipps-magento/issues/new).
 
-For other questions, contact our support through.... [].
-
-Always include a  description of the problem detailed
-
-
 Magento is an open-source e-commerce platform written in PHP: https://magento.com
 
 For Magento support, please see the Magento Help Center: https://support.magento.com/hc/en-us
@@ -61,6 +56,8 @@ Magento Inc is an Adobe company: https://magento.com/about
 Please follow this [instruction](https://github.com/vippsas/vipps-developers/blob/master/contact.md) to contact us.
 
 See the Vipps Developers repository for Vipps contact information, etc: https://github.com/vippsas/vipps-developers
+
+Always include a  description of the problem detailed
 
 ## License 
 
