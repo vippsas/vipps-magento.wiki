@@ -43,14 +43,14 @@ If you have experienced any issue with Vipps try to enable `Request Profiling` a
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png?raw=true) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png) 
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
 Requests Profiling is a page in Magento admin panel that helps you to track a communication between Vipps and Magento.
 You can find the page under `System -> Vipps`
 
-![Screenshot of Request Profiling Grid](src/images/request_profiling.png?raw=true)
+![Screenshot of Request Profiling Grid](src/images/request_profiling.png)
 
 On the page you can see the list of all requests for all orders that Magento sends to Vipps. 
 By clicking on a link `Show` in an `Action` column of grid you can find appropriate response from Vipps.
@@ -64,7 +64,7 @@ Vipps Payments configuration is divided by sections. It helps to quickly find an
 1. Basic Vipps Settings.
 1. Express Checkout Settings.
 
-![Screenshot of Vipps Settings](src/images/vipps_method.png?raw=true)
+![Screenshot of Vipps Settings](src/images/vipps_method.png)
 
 Please ensure you check all configuration settings prior to using Vipps Payment. 
 Pay attention to the Vipps Basic Settings section, namely `Saleunit Serial Number`, `Client ID`, `Client Secret`, `Subscription Key 1`, `Subscription Key 2`.
@@ -73,11 +73,11 @@ For information about how to find the above values, see the [Vipps Developer Por
 
 #### Basic Vipps Settings
 
-![Screenshot of Basic Vipps Settings](src/images/vipps_basic.png?raw=true)
+![Screenshot of Basic Vipps Settings](src/images/vipps_basic.png)
 
 #### Express Checkout Settings
 
-![Screenshot of Express Vipps Settings](src/images/express_vipps_settings.png?raw=true)
+![Screenshot of Express Vipps Settings](src/images/express_vipps_settings.png)
 
 ## Order processing
 
@@ -85,4 +85,4 @@ Please refer to Magento official documentation to learn more about [order proces
 
 ## Additional info
 
-Please contact by [support](Home.md#Support)
+Please contact by [support](https://github.com/vippsas/vipps-magento/wiki)

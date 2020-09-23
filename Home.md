@@ -36,11 +36,11 @@ By clicking the `Configure` button, all configuration module settings will be sh
 
 ## Documentation
 
-Please read a documentation in [Documentation.md](Documentation.md)
+Please read a documentation in [Documentation.md](https://github.com/vippsas/vipps-magento/wiki/Documentation)
 
 ## FAQ
 
-Please follow the info in [FAQ.md](FAQ.md)
+Please follow the info in [FAQ.md](https://github.com/vippsas/vipps-magento/wiki/FAQ)
 
 ## Support
 
@@ -64,4 +64,4 @@ See the Vipps Developers repository for Vipps contact information, etc: https://
 
 ## License 
 
-MIT license. For more information, please check the [LICENSE.md](LICENSE.md) file
+MIT license. For more information, please check the [LICENSE.md](https://github.com/vippsas/vipps-magento/wiki/LICENSE) file

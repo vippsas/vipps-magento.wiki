@@ -24,14 +24,14 @@ If you have experienced any issue with Vipps try to enable `Request Profiling` a
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png?raw=true) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png) 
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
 Requests Profiling is a page in Magento admin panel that helps you to track a communication between Vipps and Magento.
 You can find the page under `System -> Vipps`
 
-![Screenshot of Request Profiling Grid](src/images/request_profiling.png?raw=true)
+![Screenshot of Request Profiling Grid](src/images/request_profiling.png)
 
 On the page you can see the list of all requests for all orders that Magento sends to Vipps. 
 By clicking on a link `Show` in an `Action` column of grid you can find appropriate response from Vipps.
@@ -66,9 +66,9 @@ Cancel Failed - Means failed to cancel payment. Record in this status require ad
 
 ## Tax Calculation for Express Checkout
 When enabling the Express checkout payment in the configuration area you may see a notification at the top of admin panel saying:
-![Express Checkout notice](src/images/express-checkout-notice.png?raw=true)
+![Express Checkout notice](src/images/express-checkout-notice.png)
 
 This means that you should change Tax Calculation Settings to be based on **Shipping Origin**:
-![Tax Calculation Settings](src/images/tax-origin-settings.png?raw=true)
+![Tax Calculation Settings](src/images/tax-origin-settings.png)
 
 Otherwise an issue with calculating delivery cost might occur.
