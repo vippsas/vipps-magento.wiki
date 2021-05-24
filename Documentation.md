@@ -43,7 +43,7 @@ If you have experienced any issue with Vipps try to enable `Request Profiling` a
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png) 
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
@@ -73,11 +73,31 @@ For information about how to find the above values, see the [Vipps Developer Por
 
 #### Basic Vipps Settings
 
-![Screenshot of Basic Vipps Settings](src/images/vipps_basic.png)
+![Screenshot of Basic Vipps Settings](src/images/vipps_basic_v2.png)
+
+
+#### Checkout Settings
+
+Vipps payment will be unavailable when any of methods is selected on checkout. Also chosen methods will be unavailable on Vipps Express Checkout page.
+
+![Screenshot of Checkout Settings](src/images/checkout_settings.png)
+
 
 #### Express Checkout Settings
 
 ![Screenshot of Express Vipps Settings](src/images/express_vipps_settings.png)
+
+#### Cancellation Settings
+
+Here you could configure following settings: 
+
+ - "Cart Persistence", if set to "Yes", in case when client cancel an order on Vipps side, cart contains recently added products.
+ - "Number of Attempts", number of failed attempts to place an order before order will be canceled.
+ - "Storage Period", number of days to store quotes information. 0 value to keep all records.
+ - "Inactivity Time", developers only. Number of minutes that customer is idle before Vipps order will be canceled in Magento.
+ - "Processing Type", deprecated settings that will be removed in future releases. (should be set to "Automatic")
+
+![Screenshot of Checkout Settings](src/images/cancellation_settings.png)
 
 ## Order processing
 

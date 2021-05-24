@@ -18,13 +18,32 @@ See: [How to contact Vipps Integration](https://github.com/vippsas/vipps-develop
 Vipps depends on a proper cron job configuration for background processing of orders. 
 Failure to set it up properly means Vipps will not function as expected.
 
+## Why are some orders missing in Magento?
+
+This scenario is possible for express payment flow. Unlike of regular payment, order is not created before redirecting to
+Vipps Landing page. If transaction was successfully initiated by client  - inside DB table `vipps_quote` will be created a new record
+with a quote ID and reserved order ID. This can be helpful to find a status of a transaction.
+
+## Klarna Checkout
+
+To enable Vipps Payment method for Klarna Checkout it should be chosen in the list of external payment method in appropriate Klarna Checkout settings section.
+
+![Screenshot of Klarna Checkout settings](src/images/klarna_checkout.png)
+
+#### Known issues
+
+Right after press "Place Order" button client see the page with message 
+`{"url":"https:\/\/apitest.vipps.no\/dwo-api-application\/v1\/****"}`
+
+**Solution:** Update your Vipps module to the latest version.
+
 ## How to enable debug mode / requests profiling
 
 If you have experienced any issue with Vipps try to enable `Request Profiling` and `Debug` features under vipps payment configuration area: 
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic.png) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png) 
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
