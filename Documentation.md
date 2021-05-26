@@ -120,7 +120,7 @@ See also the Magento documentation for [order management](https://docs.magento.c
 1. If it is specified that Magento has to cancel all failed quotes then Magento fetches all records marked as `Place Failed`, cancel them and marks as `Cancelled`
 
 Here is a diagram of the process
-![Screenshot of Quote Processing Flow](docs/images/quote-monitoring-flow.png)
+![Screenshot of Quote Processing Flow](src/images/quote-monitoring-flow.png)
 
 
 # Requests Profiling
