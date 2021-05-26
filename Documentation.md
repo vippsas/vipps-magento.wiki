@@ -1,5 +1,22 @@
 
-## Installation
+## Table of contents
+
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Add a separate connection for Vipps resources](#add-a-separate-connection-for-vipps-resources)
+- [Enable debug mode / requests profiling](#enable-debug-mode-requests-profiling)
+- [Settings](#settings)
+- [Basic Vipps Settings](#basic-vipps-settings)
+- [Checkout Settings](#checkout-settings)
+- [Express Checkout Settings](#express-checkout-settings)
+- [Cancellation](#cancellation-settings)
+- [Order processing](#order-processing)
+- [Quote Processing Flow](#quote-processing-flow)
+- [Requests Profiling](#requests-profiling)
+- [Additional info](#additional-info)
+
+
+### Installation
 
 1. Navigate to your [Magento root directory](https://devdocs.magento.com/guides/v2.2/extension-dev-guide/build/module-file-structure.html).
 1. Enter command: `composer require vipps/module-payment`
@@ -7,7 +24,7 @@
 1. Enter command: `php bin/magento setup:upgrade`
 1. Put your Magento in production mode if it’s required.
 
-## Configuration
+### Configuration
 
 The Vipps Payment module can be easily configured to meet business expectations of your web store. This section will show you how to configure the extension via `Magento Admin`.
 
@@ -71,19 +88,19 @@ Pay attention to the Vipps Basic Settings section, namely `Saleunit Serial Numbe
 
 For information about how to find the above values, see the [Vipps Portal documentation](https://github.com/vippsas/vipps-developers/blob/master/vipps-getting-started.md#getting-the-api-keys).
 
-#### Basic Vipps Settings
+### Basic Vipps Settings
 
 ![Screenshot of Basic Vipps Settings](src/images/vipps_basic_v2.png)
 
 
-#### Checkout Settings
+### Checkout Settings
 
 Vipps payment will be unavailable when any of methods is selected on checkout. Also chosen methods will be unavailable on Vipps Express Checkout page.
 
 ![Screenshot of Checkout Settings](src/images/checkout_settings.png)
 
 
-#### Express Checkout Settings
+### Express Checkout Settings
 
 ![Screenshot of Express Vipps Settings](src/images/express_vipps_settings.png)
 
@@ -99,7 +116,7 @@ Here you could configure following settings:
 
 ![Screenshot of Checkout Settings](src/images/cancellation_settings.png)
 
-## Order processing
+### Order processing
 
 Please refer to Magento official documentation to learn more about [order processing](https://docs.magento.com/user-guide/sales/order-processing.html).
 See also the Magento documentation for [order management](https://docs.magento.com/m2/ce/user_guide/sales/order-management.html).
@@ -120,10 +137,11 @@ See also the Magento documentation for [order management](https://docs.magento.c
 1. If it is specified that Magento has to cancel all failed quotes then Magento fetches all records marked as `Place Failed`, cancel them and marks as `Cancelled`
 
 Here is a diagram of the process
+
 ![Screenshot of Quote Processing Flow](src/images/quote-monitoring-flow.png)
 
 
-# Requests Profiling
+### Requests Profiling
 
 Requests Profiling is a page in Magento admin panel that helps you to track a communication between Vipps and Magento.
 You can find the page under `System -> Vipps`
@@ -135,6 +153,6 @@ Using built-in Magento grid filter you could easily find all requests per order 
 
 
 
-## Additional info
+### Additional info
 
 Please contact by [support](https://github.com/vippsas/vipps-magento/wiki)
