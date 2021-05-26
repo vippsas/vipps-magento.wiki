@@ -3,7 +3,7 @@
 
 1. Navigate to your [Magento root directory](https://devdocs.magento.com/guides/v2.2/extension-dev-guide/build/module-file-structure.html).
 1. Enter command: `composer require vipps/module-payment`
-1. Enter command: `php bin/magento module:enable Vipps_Payment` 
+1. Enter command: `php bin/magento module:enable Vipps_Payment`
 1. Enter command: `php bin/magento setup:upgrade`
 1. Put your Magento in production mode if it’s required.
 
@@ -39,11 +39,11 @@ These settings are required to prevent profiles loss when Magento reverts invoic
 
 ### Enable debug mode / requests profiling
 
-If you have experienced any issue with Vipps try to enable `Request Profiling` and `Debug` features under vipps payment configuration area: 
+If you have experienced any issue with Vipps try to enable `Request Profiling` and `Debug` features under vipps payment configuration area:
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png)
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
@@ -52,7 +52,7 @@ You can find the page under `System -> Vipps`
 
 ![Screenshot of Request Profiling Grid](src/images/request_profiling.png)
 
-On the page you can see the list of all requests for all orders that Magento sends to Vipps. 
+On the page you can see the list of all requests for all orders that Magento sends to Vipps.
 By clicking on a link `Show` in an `Action` column of grid you can find appropriate response from Vipps.
 
 Using built-in Magento grid filter you could find all requests per order that you are interested in.
@@ -66,7 +66,7 @@ Vipps Payments configuration is divided by sections. It helps to quickly find an
 
 ![Screenshot of Vipps Settings](src/images/vipps_method.png)
 
-Please ensure you check all configuration settings prior to using Vipps Payment. 
+Please ensure you check all configuration settings prior to using Vipps Payment.
 Pay attention to the Vipps Basic Settings section, namely `Saleunit Serial Number`, `Client ID`, `Client Secret`, `Subscription Key 1`, `Subscription Key 2`.
 
 For information about how to find the above values, see the [Vipps Portal documentation](https://github.com/vippsas/vipps-developers/blob/master/vipps-getting-started.md#getting-the-api-keys).
@@ -89,7 +89,7 @@ Vipps payment will be unavailable when any of methods is selected on checkout. A
 
 #### Cancellation Settings
 
-Here you could configure following settings: 
+Here you could configure following settings:
 
  - "Cart Persistence", if set to "Yes", in case when client cancel an order on Vipps side, cart contains recently added products.
  - "Number of Attempts", number of failed attempts to place an order before order will be canceled.
@@ -101,7 +101,39 @@ Here you could configure following settings:
 
 ## Order processing
 
-Please refer to Magento official documentation to learn more about [order processing](https://docs.magento.com/user-guide/sales/order-processing.html)
+Please refer to Magento official documentation to learn more about [order processing](https://docs.magento.com/user-guide/sales/order-processing.html).
+See also the Magento documentation for [order management](https://docs.magento.com/m2/ce/user_guide/sales/order-management.html).
+
+
+
+### Quote Processing Flow
+
+1. When payment was initiated a new record is created on Vipps Quote Monitoring page with status `New`.
+1. Magento polls Vipps for orders to process by cron.
+1. When order was accepted on Vipps side, Magento is trying to place an order and marks a record as `Placed`
+1. When order was cancelled on Vipps side, Magento marks such record as `Cancelled`
+1. If order has not been accepted on Vipps side within some period of time so it marked as expired, Magento marks it as `Expired`
+1. If order has not been yet accepted on Vipps side and has not been expired yet, Magento marks it as `Processing`. Appropriate message added on record details page.
+1. If order accepted on Vipps side but an error occurred during order placement on Magento side, such record marks as `Processing`. Appropriate message added on record details page.
+1. Magento is trying to process the same record `3` times and when it failed after `3` times such record marks as `Place Failed`.
+1. It is possible to specify that Magento has to cancel Vipps order automatically when appropriate Magento quote was failed so that client's money released. See `Store -> Sales -> Payment Methods -> Vipps -> Cancellation`
+1. If it is specified that Magento has to cancel all failed quotes then Magento fetches all records marked as `Place Failed`, cancel them and marks as `Cancelled`
+
+Here is a diagram of the process
+![Screenshot of Quote Processing Flow](docs/images/quote-monitoring-flow.png)
+
+
+# Requests Profiling
+
+Requests Profiling is a page in Magento admin panel that helps you to track a communication between Vipps and Magento.
+You can find the page under `System -> Vipps`
+
+On the page you can see the list of all requests for all orders that Magento sends to Vipps.
+By clicking on a link `Show` in an `Action` column of grid you can find appropriate response from Vipps.
+
+Using built-in Magento grid filter you could easily find all requests per order that you are interested in.
+
+
 
 ## Additional info
 
