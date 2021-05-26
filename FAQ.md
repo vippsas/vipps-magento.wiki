@@ -1,3 +1,16 @@
+
+## Table of contents
+
+- [How can I get help with Vipps for Magento?](#how-can-i-get-help-with-vipps-for-magento)
+  - [How can I get help with Vipps (unrelated to Magento)?](#how-can-i-get-help-with-vipps-unrelated-to-magento)
+- [Why does it take so long after purchase before orders are created in Magento?](#why-does-it-take-so-long-after-purchase-before-orders-are-created-in-magento)
+- [Why are some orders missing in Magento?](#why-are-some-orders-missing-in-magento?)
+- [Klarna Checkout](#klarna-checkout)
+- [Known issues](#known-issues)
+- [How to enable debug mode / requests profiling](#how-to-enable-debug-mode-requests-profiling)
+- [Quote Monitoring Tool](#quote-monitoring-tool)
+- [Tax Calculation for Express Checkout](#tax-calculation-for-express-checkout)
+
 ## How can I get help with Vipps for Magento?
 
 Vipps for Magento is developed by [Vaimo](https://www.vaimo.com), and the same developers who made
@@ -15,7 +28,7 @@ See: [How to contact Vipps Integration](https://github.com/vippsas/vipps-develop
 
 ## Why does it take so long after purchase before orders are created in Magento?
 
-Vipps depends on a proper cron job configuration for background processing of orders. 
+Vipps depends on a proper cron job configuration for background processing of orders.
 Failure to set it up properly means Vipps will not function as expected.
 
 ## Why are some orders missing in Magento?
@@ -30,20 +43,20 @@ To enable Vipps Payment method for Klarna Checkout it should be chosen in the li
 
 ![Screenshot of Klarna Checkout settings](src/images/klarna_checkout.png)
 
-#### Known issues
+### Known issues
 
-Right after press "Place Order" button client see the page with message 
+Right after press "Place Order" button client see the page with message
 `{"url":"https:\/\/apitest.vipps.no\/dwo-api-application\/v1\/****"}`
 
 **Solution:** Update your Vipps module to the latest version.
 
 ## How to enable debug mode / requests profiling
 
-If you have experienced any issue with Vipps try to enable `Request Profiling` and `Debug` features under vipps payment configuration area: 
+If you have experienced any issue with Vipps try to enable `Request Profiling` and `Debug` features under vipps payment configuration area:
 
 `Stores -> Configuration -> Sales -> Payment Methods -> Vipps`
 
-![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png) 
+![Screenshot of Vipps Configuration Area](src/images/vipps_basic_v2.png)
 
 After that, all information related to vipps payment module will be stored into two files `{project_root}/var/log/vipps_exception.log` or `{project_root}/var/log/vipps_debug.log`.
 
@@ -52,7 +65,7 @@ You can find the page under `System -> Vipps`
 
 ![Screenshot of Request Profiling Grid](src/images/request_profiling.png)
 
-On the page you can see the list of all requests for all orders that Magento sends to Vipps. 
+On the page you can see the list of all requests for all orders that Magento sends to Vipps.
 By clicking on a link `Show` in an `Action` column of grid you can find appropriate response from Vipps.
 
 Using built-in Magento grid filter you could find all requests per order that you are interested in.
