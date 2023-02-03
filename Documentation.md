@@ -4,7 +4,7 @@
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Add a separate connection for Vipps resources](#add-a-separate-connection-for-vipps-resources)
-- [Enable debug mode / requests profiling](#enable-debug-mode-requests-profiling)
+- [Enable debug mode / requests profiling](#enable-debug-mode--requests-profiling)
 - [Settings](#settings)
 - [Basic Vipps Settings](#basic-vipps-settings)
 - [Checkout Settings](#checkout-settings)
