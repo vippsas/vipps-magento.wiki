@@ -126,14 +126,18 @@ See also the Magento documentation for [order management](https://docs.magento.c
 ### Quote Processing Flow
 
 1. When payment was initiated a new record is created on Vipps Quote Monitoring page with status `New`.
-   2. In case of "Regular Payment" order immediately placed on Magento side with status "new/pending/payment review" (depends on appropriate configuration)
+   - In case of "Regular Payment" order immediately placed on Magento side with status "new/pending/payment review" (depends on appropriate configuration)
+
 1. Magento polls Vipps for orders to process by cron.
 1. When order was accepted on Vipps side, Magento is trying to place an order and marks a record as `Placed`
-   2. In case of "Regular Payment" Magento order moved to status "processing"
+   - In case of "Regular Payment" Magento order moved to status "processing"
+
 1. When order was cancelled on Vipps side, Magento marks such record as `Cancelled`
-   2. Cancel order on Magento side if it was previously placed.
+   - Cancel order on Magento side if it was previously placed.
+
 1. If order has not been accepted on Vipps side within some period of time so it marked as expired, Magento marks it as `Expired`
-   2. Cancel order on Magento side if it was placed before.
+   - Cancel order on Magento side if it was placed before.
+
 1. If order has not been yet accepted on Vipps side and has not been expired yet, Magento marks it as `Processing`. Appropriate message added on record details page.
 1. If order accepted on Vipps side but an error occurred during order placement on Magento side, such record marks as `Processing`. Appropriate message added on record details page.
 1. Magento is trying to process the same record `3` times and when it failed after `3` times such record marks as `Place Failed`.
