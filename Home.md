@@ -16,7 +16,7 @@ See also the Magento documentation for order management: https://docs.magento.co
 * Supported protocols HTTP1/HTTP1.1
    * Magento relies on the [Zend Framework](https://framework.zend.com), which does not support HTTP/2.
    * HTTP/1.1 must therefore be "forced", typically by using [CPanel](https://documentation.cpanel.net/display/EA4/Apache+Module%3A+HTTP2) or similar.
-* A verified Vipps Payment merchant account - [sign up here](https://vippsbedrift.no/signup/vippspanett/)
+* A verified Vipps Payment merchant account - [sign up here](https://portal.vipps.no/register/vippspanett)
 
 ## Installation
 
